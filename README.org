@@ -31,8 +31,8 @@ This example uses the latest known upstream ~master~ build for
   { pkgs, inputs, ... }:
   
   inputs.zignix.lib.${pkgs.stdenv.hostPlatform.system}.fromBuild {
-    version = "0.18.0-dev.1452+1261d08ff";
-    sha256 = "sha256-IkB5z40sAqcMSnj0Qk24S0JdBX8abCvILes4fyWYOr8=";
+    version = "0.18.0-dev.1708+99ab0934a";
+    sha256 = "sha256-DgxUELv0vcAdtT0+SMIIniVZJ0NLjzrt0i2TZ1Xb+Xk=";
   }
 #+end_src
 
@@ -45,7 +45,7 @@ The repo ships these pinned packages, kept current automatically (built from ups
 
 | Package      | Tracks              | Version                  |
 |--------------+---------------------+--------------------------|
-| ~zig-master~ | latest ~master~       | ~0.18.0-dev.1452+1261d08ff~ |
+| ~zig-master~ | latest ~master~       | ~0.18.0-dev.1708+99ab0934a~ |
 | ~zig-0_17~     | latest 0.17 release | ~0.17.1~                   |
 | ~zig-0_16~     | latest 0.16 release | ~0.16.0~                   |
 
@@ -175,8 +175,8 @@ kept short for illustration.
           let
             pkgs = nixpkgs.legacyPackages.${system};
             zig = zignix.lib.${system}.fromBuild {
-              version = "0.18.0-dev.1452+1261d08ff";
-              sha256 = "sha256-IkB5z40sAqcMSnj0Qk24S0JdBX8abCvILes4fyWYOr8="; # x86_64-linux; use each system's hash
+              version = "0.18.0-dev.1708+99ab0934a";
+              sha256 = "sha256-DgxUELv0vcAdtT0+SMIIniVZJ0NLjzrt0i2TZ1Xb+Xk="; # x86_64-linux; use each system's hash
             };
           in {
             default = pkgs.mkShell { packages = [ zig ]; };
@@ -346,7 +346,7 @@ hash first:
 
 #+begin_src nix
   zignix.lib.${system}.fromBuild {
-    version = "0.18.0-dev.1452+1261d08ff";
+    version = "0.18.0-dev.1708+99ab0934a";
     sha256 = zignix.lib.${system}.fakeHash;
   }
 #+end_src
