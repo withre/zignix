@@ -1,7 +1,7 @@
 const std = @import("std");
 const builtin = @import("builtin");
 
-const pinned_zig_version = "0.18.0-dev.2031+82a9aa7f7";
+const pinned_zig_version = "0.18.0-dev.2032+ce820ab09";
 
 pub fn main() void {
     const actual_zig_version = builtin.zig_version_string;
