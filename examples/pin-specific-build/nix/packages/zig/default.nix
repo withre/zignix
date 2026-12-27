@@ -43,15 +43,15 @@
 # own project, bumping the pin is up to you.
 
 inputs.zignix.lib.${pkgs.stdenv.hostPlatform.system}.fromBuild {
-  # Pinned: 0.18.0-dev.2026+93ba569b8 (upstream master as of 2026-12-25).
-  version = "0.18.0-dev.2026+93ba569b8";
+  # Pinned: 0.18.0-dev.2031+82a9aa7f7 (upstream master as of 2026-12-26).
+  version = "0.18.0-dev.2031+82a9aa7f7";
 
   # Converted from .master["x86_64-linux"].shasum etc. in index.json.
   sha256 =
     {
-      x86_64-linux   = "sha256-JhAp0jufz6nY9fat2shLNSfnbFOfLlUprQAdQrDwJ6s=";
-      aarch64-linux  = "sha256-aEFUiacHGKgc8YMPAirRKsBUA5EaKMYxvprf3ARENBc=";
-      x86_64-darwin  = "sha256-wYgKbKz1TbzMZ+uR7eGSpe38uw7KqMO9hWyOgkg7WlM=";
-      aarch64-darwin = "sha256-bp5LwgqyaA6NM0ZYqmQeuhSYxRha26hG9kx0fKOsMco=";
+      x86_64-linux   = "sha256-cP6KGKA9ZfDkbK+SSxcr6CL1v6reFrQ7c55E0DLkjjc=";
+      aarch64-linux  = "sha256-/3svN4si7+mw8xzRY0Y2/XX93ZvnXvL3emPZR9y1XVA=";
+      x86_64-darwin  = "sha256-J9SjelskpXksRB/mogX9MCMVQrrzP4DPzUyIxtwzIy0=";
+      aarch64-darwin = "sha256-UAAZo57O6lj4WSldV04zsoloMzoS8ls5Wx6agPWd1w8=";
     }.${pkgs.stdenv.hostPlatform.system};
 }

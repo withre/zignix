@@ -22,16 +22,16 @@ let
     inherit (pkgs) lib;
   };
 
-  # Pin: 0.18.0-dev.2026+93ba569b8 (2026-12-26)
+  # Pin: 0.18.0-dev.2031+82a9aa7f7 (2026-12-27)
   # Nix sha256 values converted from upstream shasums in:
   # https://ziglang.org/download/index.json
   pins = {
-    version = "0.18.0-dev.2026+93ba569b8";
+    version = "0.18.0-dev.2031+82a9aa7f7";
     sha256 = {
-      x86_64-linux   = "sha256-JhAp0jufz6nY9fat2shLNSfnbFOfLlUprQAdQrDwJ6s=";
-      aarch64-linux  = "sha256-aEFUiacHGKgc8YMPAirRKsBUA5EaKMYxvprf3ARENBc=";
-      x86_64-darwin  = "sha256-wYgKbKz1TbzMZ+uR7eGSpe38uw7KqMO9hWyOgkg7WlM=";
-      aarch64-darwin = "sha256-bp5LwgqyaA6NM0ZYqmQeuhSYxRha26hG9kx0fKOsMco=";
+      x86_64-linux   = "sha256-cP6KGKA9ZfDkbK+SSxcr6CL1v6reFrQ7c55E0DLkjjc=";
+      aarch64-linux  = "sha256-/3svN4si7+mw8xzRY0Y2/XX93ZvnXvL3emPZR9y1XVA=";
+      x86_64-darwin  = "sha256-J9SjelskpXksRB/mogX9MCMVQrrzP4DPzUyIxtwzIy0=";
+      aarch64-darwin = "sha256-UAAZo57O6lj4WSldV04zsoloMzoS8ls5Wx6agPWd1w8=";
     };
   };
 in
