@@ -22,7 +22,7 @@ let
     inherit (pkgs) lib;
   };
 
-  # Pin: 0.18.0-dev.2032+ce820ab09 (2026-12-27)
+  # Pin: 0.18.0-dev.2032+ce820ab09 (2026-12-28)
   # Nix sha256 values converted from upstream shasums in:
   # https://ziglang.org/download/index.json
   pins = {
